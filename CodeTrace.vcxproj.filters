@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Demo DSA Theory Project"><UniqueIdentifier>{ecde98de-d1fb-41af-9a52-2008793d7251}</UniqueIdentifier></Filter>
+    <Filter Include="Demo DSA Theory Project\1 Renamed and Shuffled"><UniqueIdentifier>{6de67988-2a54-451d-a363-33ff2986ee41}</UniqueIdentifier></Filter>
+    <Filter Include="Demo DSA Theory Project\2 Junk Filler"><UniqueIdentifier>{9cf572b9-6562-4c04-a892-0c8b26d22c2e}</UniqueIdentifier></Filter>
+    <Filter Include="Demo DSA Theory Project\3 Different Tasks"><UniqueIdentifier>{055352e5-67d4-472f-8e81-c4173e61dd52}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CodeTrace.cpp" />
+    <None Include="Demo DSA Theory Project\1 Renamed and Shuffled\original.cpp"><Filter>Demo DSA Theory Project\1 Renamed and Shuffled</Filter></None>
+    <None Include="Demo DSA Theory Project\1 Renamed and Shuffled\shuffled.cpp"><Filter>Demo DSA Theory Project\1 Renamed and Shuffled</Filter></None>
+    <None Include="Demo DSA Theory Project\2 Junk Filler\filler.cpp"><Filter>Demo DSA Theory Project\2 Junk Filler</Filter></None>
+    <None Include="Demo DSA Theory Project\2 Junk Filler\original.cpp"><Filter>Demo DSA Theory Project\2 Junk Filler</Filter></None>
+    <None Include="Demo DSA Theory Project\3 Different Tasks\matrix.cpp"><Filter>Demo DSA Theory Project\3 Different Tasks</Filter></None>
+    <None Include="Demo DSA Theory Project\3 Different Tasks\password.cpp"><Filter>Demo DSA Theory Project\3 Different Tasks</Filter></None>
+  </ItemGroup>
+</Project>
